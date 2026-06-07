@@ -1,0 +1,53 @@
+:root {
+  --hero-bg: linear-gradient(135deg, rgba(13, 110, 253, 0.14), rgba(25, 135, 84, 0.08));
+}
+
+body {
+  color: #1f2937;
+}
+
+.hero {
+  background: var(--hero-bg);
+  border-radius: 1.5rem;
+}
+
+.metric-value {
+  font-size: 1.8rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.metric-unit {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.status-dot {
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 999px;
+  background: #f59e0b;
+  box-shadow: 0 0 0 0.45rem rgba(245, 158, 11, 0.15);
+}
+
+.status-dot.is-live {
+  background: #16a34a;
+  box-shadow: 0 0 0 0.45rem rgba(22, 163, 74, 0.15);
+}
+
+.chart-shell {
+  min-height: 280px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-name {
+  color: #6b7280;
+}
+
+.chart-card canvas {
+  max-height: 280px;
+}
