@@ -340,7 +340,7 @@ async function bootstrap() {
     });
     await loadHistoryForRange(activeHistoryRange);
     await refresh();
-    setInterval(refresh, 30_000);
+    setInterval(refresh, 10_000);
   } catch (error) {
     historyMeta.textContent = "Unable to load";
     statusPanel.innerHTML = `<div class="text-danger">${error instanceof Error ? error.message : "Unexpected error"}</div>`;
