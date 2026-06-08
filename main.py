@@ -62,6 +62,15 @@ SENSOR_DEFINITIONS: list[dict[str, Any]] = [
         "chartable": True,
         "cardable": True,
     },
+    {
+        "key": "uv",
+        "label": "UV",
+        "unit": "UVI",
+        "precision": 1,
+        "description": "Ultraviolet radiation.",
+        "chartable": True,
+        "cardable": True,
+    },
 ]
 
 CHART_GROUPS: list[dict[str, Any]] = [
@@ -92,6 +101,13 @@ CHART_GROUPS: list[dict[str, Any]] = [
         "subtitle": "Dew point over time.",
         "field": "dew_point",
         "unit": "C",
+    },
+    {
+        "id": "uv",
+        "title": "UV",
+        "subtitle": "Ultraviolet radiation.",
+        "field": "uv",
+        "unit": "UVI",
     },
 ]
 
